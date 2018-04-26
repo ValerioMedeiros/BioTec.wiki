@@ -1,4 +1,4 @@
-# Projeto BioTec
+# BioTec
 
 Seja bem vindo ao projeto BioTec.
 
