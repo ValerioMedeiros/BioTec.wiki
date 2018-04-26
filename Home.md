@@ -13,10 +13,10 @@ Seja bem vindo ao projeto BioTec. Este projeto busca automatizar a criação de 
 
 
 ## Meta para realizar e apresentar na próxima reunião na quinta (03/05/2018) 
-## Alunos de **Meca** (Pedro Henrique e Miguel):
+### Alunos de **Meca** (Pedro Henrique e Miguel):
 * Um experimento controlando a bomba usando arduino ou nodeMCU
 * Desenho da placa shield para o nodemcu
-## Alunos de **Info** (Alisson Araújo e Isaac Wesly):
+### Alunos de **Info** (Alisson Araújo e Isaac Wesly):
 * Estudar o node-red, vejam também este [video](https://www.youtube.com/watch?v=7nwr3QB3HlM).
 * [Instalar](https://www.filipeflop.com/blog/primeiros-passos-node-red-arduino-uno/) e realizar o tutorial [1](http://noderedguide.com/nr-lecture-1/), [2](http://noderedguide.com/nr-lecture-2/) e [3](http://noderedguide.com/nr-lecture-3/).
  
