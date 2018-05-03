@@ -18,5 +18,7 @@ Seja bem vindo ao projeto BioTec. Este projeto busca automatizar a criação de 
 * Desenho da placa shield para o nodemcu
 ### Alunos de **Info** (Alisson Araújo e Isaac Wesly):
 * Estudar o node-red, vejam também este [video](https://www.youtube.com/watch?v=7nwr3QB3HlM).
-* [Instalar](https://www.filipeflop.com/blog/primeiros-passos-node-red-arduino-uno/) e realizar o tutorial [1](http://noderedguide.com/nr-lecture-1/), [2](http://noderedguide.com/nr-lecture-2/) e [3](http://noderedguide.com/nr-lecture-3/).
+* [Instalar](https://www.filipeflop.com/blog/primeiros-passos-node-red-arduino-uno/) e realizar o tutorial [1](http://noderedguide.com/nr-lecture-1/), [2](node-red-lecture-2-building-your-first-flows-15/) e [3](http://noderedguide.com/nr-lecture-3/).
  
+* Reunião realizada em 03/05/2018 manteve as metas 
+* Estavam presentes Isaac e Pedro
