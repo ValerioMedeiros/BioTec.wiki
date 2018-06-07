@@ -4,11 +4,11 @@ Seja bem vindo ao projeto BioTec. Este projeto busca automatizar a criação de 
 
 
 ### Elementos que serão controlados:
-* Bomba (p/ próxima reunião - saída 3.3v) 
-* Luz
-* Sensor de temperatura
-* Válvula de drenagem
-* Nível de água
+* Bomba (p/ próxima reunião - saída 3.3v)  (Slider binário)
+* Luz  (Faixa de valor)
+* Sensor de temperatura (Faixa de valor)
+* Válvula de drenagem (Slider binário)
+* Nível de água    (Slider)
 * PH  (Futuro próximo)
 
 
@@ -22,3 +22,16 @@ Seja bem vindo ao projeto BioTec. Este projeto busca automatizar a criação de 
  
 * Reunião realizada em 03/05/2018 manteve as metas 
 * Estavam presentes Isaac e Pedro
+
+
+* Reunião realizad em 07/06/2018 novas metas
+** Estava presente Alisson
+** Escreve um modelo de interface gráfica no caderno e expliquei resumidamente como usar o dashboard.
+
+
+## Componentes a ser desenvolvido: DashBoard com Node Red (Alisson)
+* Instale o plugin dashboard
+* Assista [isto](https://www.youtube.com/watch?v=GUVERLcvXsI) e estude sobre o dashboard.
+* Crie uma primeira versão da interface.
+* Teste a interface gerando valores aleatorios para ser exibidos
+
