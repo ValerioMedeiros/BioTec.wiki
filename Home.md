@@ -45,4 +45,9 @@ Passo 1 Estudar e tentar criar um exemplo de programa arduino/nodemcu que liga u
 Passo 2 Estudar e tentar criar um exemplo de programa arduino/nodemcu que liga o led com mensagem mqtt. Veja exemplos em: https://www.google.com/search?client=ubuntu&channel=fs&q=nodemcu+led+mqtt+&ie=utf-8&oe=utf-8
 * Estava presente somente Alisson.
 
-
+# Reunião realizada em 14/09/2018
+* Emprestei o nodemcu para criação de um exemplo já usando a placa. 
+* Recomendei que programasse este exemplo (https://www.filipeflop.com/blog/programar-nodemcu-com-ide-arduino/)
+* Meta da próxima reunião montar o protótipo para funcionar e deixar no armário de pesquisa de Doolan.
+* Alertei que o projeto estava atrasado "com indicação de luz amarela quase vermelha".
+* Estava presente apenas o aluno Pedro.
